@@ -1,6 +1,6 @@
 cask "past-perfect" do
-  version "1.3.5"
-  sha256 "90f2c86526a7d5d5c893eca9e4d27b797fd94bc11da752a0b126cff2a4d796ff"
+  version "1.3.7"
+  sha256 "a861c0420f684963d7cc02a42466a0c1c8be0e8ecc87b157b66c4298444db8b3"
 
   url "https://pastperfect.marcowilka.de/downloads/PastPerfect-#{version}-mac.dmg"
   name "Past Perfect"
